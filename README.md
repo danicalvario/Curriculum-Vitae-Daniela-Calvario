@@ -1,85 +1,73 @@
-# Curriculum-Vitae-Daniela-Calvario
-[Daniela Calvario - Curriculum Vitae.md](https://github.com/user-attachments/files/36178023/Daniela.Calvario.-.Curriculum.Vitae.md)
+# DANIELA CALVARIO GURREA
+**— ESTUDIANTE DE MÁSTER EN DIRECCIÓN TURÍSTICA —**
 
-# DANIELA CALVARIO
+> *"Apasionada por el sector hotelero, su gestión integral y el Revenue Management. Orientada a crear experiencias personalizadas con iniciativa, curiosidad y rigor profesional."*
 
-## ESTUDIANTE DE MÁSTER DE DIRECCIÓN TURÍSTICA
+---
 
-Actualmente curso el Máster en Dirección Turística en la Universidad de Cádiz. Me apasiona el sector hotelero, especialmente su gestión y el Revenue Management. Soy una persona con iniciativa, curiosidad y muchas ganas de aprender, asumir nuevos retos y seguir 
+## 01 / Perfil
+Actualmente curso el Máster en Dirección Turística en la Universidad de Cádiz. Me apasiona el sector hotelero, especialmente su gestión operativa y el Revenue Management. Soy una persona con iniciativa, curiosidad y muchas ganas de aprender, asumir nuevos retos y seguir creciendo profesionalmente dentro de la hospitalidad de calidad.
 
-### creciendo profesionalmente.
+---
 
-# Experiencia laboral
+## 02 / Experiencia
 
-# Quién soy
+### Recepcionista | Hotel Soho Boutique Jerez ****
+*2026 · Jornada completa*
+- Gestión integral de recepción en turnos de mañana, tarde y noche como única responsable operativa en el hotel, asumiendo toma de decisiones autónoma.
+- Realización de auditorías nocturnas.
+- Facturación de Hotel, Eventos y departamento de Alimentos y Bebidas (F&B).
 
-### 2026 Daniela Calvario Gurrea Recepcionista \| Hotel Soho Boutique Jerez \*\*\*\*
+### Recepcionista (Prácticas) | Hotel OLOM *** Adults Recommended
+*2025*
+- Atención y servicio completamente personalizado, incluyendo la preparación previa de experiencias adaptadas a cada huésped.
+- Coordinación y gestión de eventos (comidas de empresa, celebraciones familiares y bodas).
+- Operativa transversal en un establecimiento con múltiples puntos de servicio: coctelería, restaurante, cocina, piscina y bar.
 
-- Recepcionista a jornada completa. Turnos de mañana, tarde y noche como única persona trabjando 
+### Recepcionista (Prácticas) | Itaca Jerez by Soho Boutique ****
+*2025*
+- Gestión de disponibilidad, reservas, labores de *check-in* / *check-out* y facturación.
+- Dominio de la operativa en distintos turnos y apoyo interdepartamental fomentando el trabajo en equipo.
 
-+34-601-32-27-79
+---
 
-en el hotel lo que hizo adquirir una gran responsabilidad y toma 
+## 03 / Formación y Especialización
 
-| danielacalvario2003@gmail.com |  | de decisiones |
-| --- | --- | --- |
-|  | ● | Auditorias nocturnas |
-| Avda. de la Libertad, Portal 3, 2ºB  |  | Facturación de Hotel, Eventos y F&B. |
+- **Máster en Dirección Turística** *(En curso)* — Universidad de Cádiz
+- **Grado en Turismo** *(2022 – 2026)* — Universidad de Cádiz | Facultad de Ciencias Sociales y Comunicación
 
-11500, El Puerto de Santa María
+### Idiomas
+| Idioma | Nivel |
+| :--- | :--- |
+| **Inglés** | Nivel Alto *(En proceso de examen C1 Cambridge)* |
+| **Francés** | Nivel Medio |
+| **Italiano** | Nivel Básico |
+| **Lengua de Signos** | Nivel Básico |
 
-**2025**
+---
 
-Recepcionista \| Practicas
+## 04 / Competencias y Filosofía
 
-# Competencias Hotel OLOM \*\*\* - Adults Recomended
+### Competencias Personales
+- Trabajo en equipo y apoyo interdepartamental
+- Gran capacidad de adaptación
+- Responsabilidad y autonomía en la toma de decisiones
+- Total flexibilidad horaria y operativa
 
-- Conocimiento del funcionamiento de un hotel con diferentes 
+### Habilidades Técnicas y Software
+- **Gestión Hotelera y Restauración (PMS / POS / RMS):** SIHOT, Cloudbeds, CoverManager, Revo, Paraty, Redforts
+- **Análisis y Productividad:** Paquete Office, Statgraphics, Herramientas de Inteligencia Artificial (IA)
 
-- Trabajo en equipo tipos de servicio, coctelería, restaurante, piscina, bar, etc.
+---
 
-    - Atención y servicio completamente personalizado
+## 05 / Contacto y Datos Adicionales
+- **Teléfono:** +34 601 32 27 79
+- **Email:** danielacalvario2003@gmail.com
+- **Ubicación:** Avda. de la Libertad, Portal 3, 2°B · 11500, El Puerto de Santa María (Cádiz)
+- **Movilidad:** Carnet de conducir B y vehículo propio
+```[cite: 1]
 
-- Gran capacidad de adaptación Preparación previa de experiencia personalizada adaptada a cada cliente
-- Responsabilidad Gestión de eventos como comidas de empresa, grandes 
-- Total flexibilidad comidas familiares y bodas.
+---
 
-    - Conocimiento del funcionamiento de cocina y restaurante
-
-# Habilidades tecnicas 2025Recepcionista \| Practicas
-
- Itaca Jerez by Soho Boutique \*\*\*\*
-
-- Paquete Office
-
-    - Conocimiento del funcionamiento y gestión de un hotel
-
-- Statgraphics Gestión de diasponibilidad y reservas
-
-    - Conocimientos sobre la gestión de diferentes turnos
-
-- Herramientas IA
-
-    - Labores de check-in / out
-
-- Cover manager Facturación
-
-    - Trabajar en equipo, conocimiento de otros departamentos y 
-
-- SIHOT ofrecer mi ayuda 
-- CLOUDBEDS
-- REDFORTS Formación 
-- REVO **2022 - 2026**
-- PARATY Grado de Turismo Universidad de Cádiz \| Facultad de Ciencias Sociales y Comunicación
-
-# Más información Idiomas
-
-- Carnet de conducir B
-
-    - Nivel Alto Inglés(En proceso examinarme C1 Cambridge)
-
-- Vehículo propio.
-
-    - Nivel Medio Francés 
-    - Nivel Básico Italiano 
-    - Nivel Básico Lengua de Signos 
+### ¿Quieres darle un giro aún más enfocado a Tarannà Sevilla?
+Como **Tarannà** es un restaurante gastronómico y ya cuentas con experiencia real usando **CoverManager** y **Revo** (dos herramientas clave en restauración de alto nivel), así como gestión de **F&B, sala, coctelería y eventos** en el Hotel OLOM y Soho Boutique, si quieres puedo prepararte una **versión adaptada específicamente para hostelería y sala** destacando aún más esa parte. ¿Te gustaría que lo hagamos?
