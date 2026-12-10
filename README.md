@@ -66,8 +66,3 @@ Actualmente curso el Máster en Dirección Turística en la Universidad de Cádi
 - **Ubicación:** Avda. de la Libertad, Portal 3, 2°B · 11500, El Puerto de Santa María (Cádiz)
 - **Movilidad:** Carnet de conducir B y vehículo propio
 ```[cite: 1]
-
----
-
-### ¿Quieres darle un giro aún más enfocado a Tarannà Sevilla?
-Como **Tarannà** es un restaurante gastronómico y ya cuentas con experiencia real usando **CoverManager** y **Revo** (dos herramientas clave en restauración de alto nivel), así como gestión de **F&B, sala, coctelería y eventos** en el Hotel OLOM y Soho Boutique, si quieres puedo prepararte una **versión adaptada específicamente para hostelería y sala** destacando aún más esa parte. ¿Te gustaría que lo hagamos?
