@@ -1,1 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Daniela Calvario Gurrea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #FAF8F5;
+      --bg-sidebar: #F3EFEA;
+      --text-main: #1E1E1E;
+      --text-muted: #6E6A63;
+      --accent-bronze: #9C7A54;
+      --border-subtle: #E2DCD3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #E8E4DE;
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.55;
+      font-size: 13.5px;
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px;
+    }
+
+    .page {
+      background-color: var(--bg-page);
+      width: 210mm;
+      min-height: 297mm;
+      box-shadow: 0 12px 35px rgba(30, 30, 30, 0.08);
+      display: grid;
+      grid-template-columns: 33% 67%;
+    }
+
+    /* Columna Izquierda */
+    .sidebar {
+      background-color: var(--bg-sidebar);
+      padding: 42px 28px;
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .section-num {
+      font-family: 'Inter', sans-serif;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-bronze);
+      display: block;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 6px;
+    }
+
+    .contact-list, .clean-list {
+      list-style: none;
+    }
+
+    .contact-list li {
+      margin-bottom: 9px;
+      font-size: 12.5px;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 12px;
+      margin-bottom: 7px;
+      font-size: 12.5px;
+    }
+
+    .clean-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--accent-bronze);
+      font-size: 11px;
+    }
+
+    .tag-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 3px 8px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      border-radius: 2px;
+      font-weight: 400;
+    }
+
+    .lang-item {
+      margin-bottom: 10px;
+    }
+
+    .lang-name {
+      font-weight: 500;
+      font-size: 12.5px;
+      display: block;
+    }
+
+    .lang-level {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .lang-note {
+      color: #A29D96;
+      font-weight: 300;
+    }
+
+    /* Columna Derecha */
+    .main-content {
+      padding: 42px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 22px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent-bronze);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: 0.5px;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .quote-intro {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 16.5px;
+      color: var(--text-muted);
+      line-height: 1.4;
+      border-left: 2px solid var(--accent-bronze);
+      padding-left: 14px;
+    }
+
+    .profile-text {
+      font-size: 13px;
+      color: var(--text-main);
+      text-align: justify;
+    }
+
+    .exp-item {
+      margin-bottom: 20px;
+    }
+
+    .exp-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: flex-start;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 2px;
+    }
+
+    .exp-role {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .exp-date {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--accent-bronze);
+      letter-spacing: 1px;
+    }
+
+    .exp-company {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      letter-spacing: 0.3px;
+    }
+
+    .exp-bullets {
+      list-style: none;
+    }
+
+    .exp-bullets li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 5px;
+      font-size: 12.8px;
+    }
+
+    .exp-bullets li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent-bronze);
+    }
+
+    .edu-item {
+      margin-bottom: 12px;
+    }
+
+    .edu-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .edu-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Ajustes para impresión en PDF */
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+        width: 100%;
+        min-height: auto;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    /* Maquetación editorial */
+    body {
+      padding: 30px 15px;
+    }
+
+    .page {
+      display: block;
+      width: min(1200px, calc(100vw - 64px));
+      padding: 18mm 20mm;
+    }
+
+    .main-content {
+      padding: 0;
+      gap: 0;
+      display: block;
+    }
+
+    header {
+      margin-bottom: 25px;
+      padding-bottom: 23px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .header-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .profile-photo {
+      display: block;
+      width: 124px;
+      height: 165px;
+      flex: 0 0 auto;
+      object-fit: cover;
+      object-position: center 38%;
+      border: 1px solid var(--border-subtle);
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .quote-intro {
+      max-width: 610px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px 28px;
+      margin: 0 0 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-nav a {
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      text-decoration: none;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .section-nav a:hover,
+    .section-nav a:focus-visible {
+      color: var(--accent-bronze);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .main-content > section {
+      margin-bottom: 23px;
+    }
+
+    .main-content > section:last-child {
+      margin-bottom: 0;
+    }
+
+    .profile-text {
+      max-width: 760px;
+      text-align: left;
+      line-height: 1.65;
+    }
+
+    .exp-item {
+      margin-bottom: 15px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .exp-role {
+      font-size: 20px;
+    }
+
+    .exp-bullets li {
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .exp-company {
+      margin-bottom: 5px;
+    }
+
+    .edu-grid,
+    .skills-grid,
+    .contact-grid {
+      display: grid;
+      gap: 22px;
+    }
+
+    .edu-grid,
+    .skills-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .skills-tools {
+      grid-column: 1 / -1;
+    }
+
+    .contact-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px 22px;
+    }
+
+    .subheading {
+      margin-bottom: 10px;
+      color: var(--text-muted);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+
+    .edu-item {
+      margin-bottom: 10px;
+    }
+
+    .edu-title {
+      font-size: 17px;
+    }
+
+    .contact-item {
+      min-width: 0;
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-item a {
+      color: inherit;
+      text-decoration-color: var(--accent-bronze);
+      text-underline-offset: 3px;
+    }
+
+    .contact-label {
+      margin-bottom: 2px;
+    }
+
+    @media (max-width: 700px) {
+      body {
+        padding: 0;
+      }
+
+      .page {
+        width: 100%;
+        min-height: 100vh;
+        padding: 32px 24px;
+      }
+
+      .edu-grid,
+      .skills-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .exp-header {
+        gap: 10px;
+      }
+
+      .exp-date {
+        white-space: nowrap;
+      }
+
+      .section-nav {
+        gap: 10px 18px;
+      }
+
+      .header-top {
+        gap: 14px;
+      }
+
+      .profile-photo {
+        width: 84px;
+        height: 112px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+
+      .page {
+        width: 100%;
+        padding: 15mm 17mm;
+      }
+
+      .main-content > section,
+      header {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .section-nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <main class="main-content">
+      <nav class="section-nav" aria-label="Navegación del currículum">
+        <a href="#perfil">Perfil</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#formacion">Formación</a>
+        <a href="#competencias">Competencias</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <header>
+        <div class="header-top">
+          <div class="header-copy">
+            <div class="eyebrow">Hospitalidad · Dirección turística</div>
+            <h1>Daniela Calvario Gurrea</h1>
+            <p class="quote-intro">
+              Una hospitalidad cuidada empieza por escuchar, atender los detalles y coordinar cada momento de la estancia.
+            </p>
+          </div>
+          <img
+            class="profile-photo"
+            src="foto-cv.jpeg"
+            alt="Fotografía de Daniela Calvario Gurrea"
+            width="124"
+            height="165"
+          >
+        </div>
+      </header>
+
+      <section id="perfil">
+        <span class="section-num">01 / Perfil</span>
+        <p class="profile-text">
+          Actualmente curso el Máster en Dirección Turística en la Universidad de Cádiz y cuento con experiencia en recepción hotelera, coordinación de eventos y operativa de alimentos y bebidas. Me interesa la gestión integral del alojamiento y el Revenue Management, con especial atención a una acogida personal y coherente en cada punto de contacto.
+        </p>
+      </section>
+
+      <section id="experiencia">
+        <span class="section-num">02 / Experiencia</span>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Recepcionista</span>
+            <span class="exp-date">2026</span>
+          </div>
+          <div class="exp-company">Hotel Soho Boutique Jerez **** · Jornada completa</div>
+          <ul class="exp-bullets">
+            <li>Atención de recepción en turnos de mañana, tarde y noche; en determinados turnos, gestión autónoma de la operativa del hotel.</li>
+            <li>Realización de auditorías nocturnas y facturación de hotel, eventos y Alimentos y Bebidas (F&amp;B).</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Recepcionista (Prácticas)</span>
+            <span class="exp-date">2025</span>
+          </div>
+          <div class="exp-company">Hotel OLOM *** Adults Recommended</div>
+          <ul class="exp-bullets">
+            <li>Atención al huésped y preparación de experiencias personalizadas según sus necesidades.</li>
+            <li>Coordinación de comidas de empresa, celebraciones familiares y bodas.</li>
+            <li>Apoyo operativo en coctelería, restaurante, cocina, piscina y bar.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-role">Recepcionista (Prácticas)</span>
+            <span class="exp-date">2025</span>
+          </div>
+          <div class="exp-company">Itaca Jerez by Soho Boutique ****</div>
+          <ul class="exp-bullets">
+            <li>Gestión de disponibilidad y reservas, procesos de check-in y check-out y facturación.</li>
+            <li>Atención de distintos turnos y colaboración con otros departamentos.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="formacion">
+        <span class="section-num">03 / Formación y Especialización</span>
+        <div class="edu-grid">
+          <div>
+            <div class="subheading">Formación Profesional</div>
+            <div class="edu-item">
+              <span class="lang-name">Máster en Dirección Turística</span>
+              <span class="lang-level">En curso · Universidad de Cádiz</span>
+            </div>
+            <div class="edu-item">
+              <span class="lang-name">Grado en Turismo</span>
+              <span class="lang-level">2022 – 2026 · Universidad de Cádiz</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="subheading">Idiomas</div>
+            <div class="lang-item">
+              <span class="lang-name">Inglés</span>
+              <span class="lang-level">Nivel alto · Título C1 de Cambridge <span class="lang-note">(en proceso)</span></span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Francés</span>
+              <span class="lang-level">Nivel medio</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Italiano</span>
+              <span class="lang-level">Nivel básico</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Lengua de signos</span>
+              <span class="lang-level">Nivel básico</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="competencias">
+        <span class="section-num">04 / Competencias y Valores</span>
+        <div class="skills-grid">
+          <div>
+            <div class="subheading">Técnicas</div>
+            <ul class="clean-list">
+              <li>Recepción, reservas, disponibilidad y procesos de entrada y salida</li>
+              <li>Atención personalizada y preparación de experiencias para huéspedes</li>
+              <li>Coordinación de eventos, auditoría nocturna y facturación hotelera y F&amp;B</li>
+            </ul>
+          </div>
+          <div>
+            <div class="subheading">Filosofía de trabajo</div>
+            <ul class="clean-list">
+              <li>Escucha atenta y trato respetuoso, adaptado a cada huésped</li>
+              <li>Autonomía responsable y comunicación clara entre departamentos</li>
+              <li>Curiosidad por la operativa, la gestión y la mejora de la experiencia</li>
+            </ul>
+          </div>
+          <div class="skills-tools">
+            <div class="subheading">Herramientas tecnológicas</div>
+            <div class="tag-group" aria-label="Herramientas tecnológicas">
+              <span class="tag">CoverManager</span>
+              <span class="tag">Revo</span>
+              <span class="tag">SIHOT</span>
+              <span class="tag">Cloudbeds</span>
+              <span class="tag">Paraty</span>
+              <span class="tag">Redforts</span>
+              <span class="tag">Office</span>
+              <span class="tag">Statgraphics</span>
+              <span class="tag">Herramientas IA</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <span class="section-num">05 / Contacto y Disponibilidad</span>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <span class="contact-label">Teléfono</span>
+            <a href="tel:+34601322779">+34 601 32 27 79</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:danielacalvario2003@gmail.com">danielacalvario2003@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Ubicación</span>
+            El Puerto de Santa María
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Movilidad</span>
+            Carnet B · Vehículo propio
+          </div>
+              
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
+
 
